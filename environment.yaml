@@ -5,7 +5,7 @@ dependencies:
   # python/env dependencies
   - python=3.15.3
   - pip
-  - uv=0.13.15
+  - uv=0.14.0
   # frame file I/O dependencies
   - python-ldas-tools-framecpp<3.0.0
   - python-nds2-client
